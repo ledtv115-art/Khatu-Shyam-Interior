@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KHATU SHYAM INTERIOR
 
-## Getting Started
+Premium architectural interior design website built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide React**.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+npm install --legacy-peer-deps
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To create a production build:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Easy Configuration
 
-To learn more about Next.js, take a look at the following resources:
+All business info, photography URLs, WhatsApp number, address, email, and social links live in one file:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [`src/data/site.ts`](./src/data/site.ts)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Things you may want to customize before publishing:
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **WhatsApp number**: Currently set to `917707886000` (matching `+91 77078 86000`).
+2. **Social links**: Update `SITE.social.instagram` and `SITE.social.facebook`.
+3. **Portfolio & gallery photos**: All 28 image URLs are unique high-resolution interior photographs sourced from Unsplash (`images.unsplash.com`). Replace them anytime with your own studio photography (and remove or update the `"Concept Demo"` badges in `PortfolioSection.tsx` when adding real completed projects).
+4. **Email address**: Update `SITE.email` with your official studio email.
